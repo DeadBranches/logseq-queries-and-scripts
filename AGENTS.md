@@ -52,31 +52,31 @@ The first javascript block contains the kit code.
 
 ### DEPRECIATED
 
-futureAppointmentTable.md
-refIcon.md
-purchaseHolderComponent.md
-daysUntilNextAppointment.md
+- futureAppointmentTable.md
+- refIcon.md
+- purchaseHolderComponent.md
+- daysUntilNextAppointment.md
 
 ## Advanced Queries
 
-advanced query.md # main query library
-grocery list.md
-shopping.md
-kit.md
-logseq.md
-organization.md
-pages.md
-people.md
-projects-example.md
+- advanced query.md *(main query library)*
+- grocery list.md
+- shopping.md
+- kit.md
+- logseq.md
+- organization.md
+- pages.md
+- people.md
+- projects-example.md
 
 ## Pages
 
-templates.md 
-data.md
+- templates.md 
+- data.md
 
 # projects
 
-%3Alogseq-journal-buddy-improvement-2024.6.md
-%3Alogseq-events-and-appointments.md
+- %3Alogseq-journal-buddy-improvement-2024.6.md
+- %3Alogseq-events-and-appointments.md
 
 
