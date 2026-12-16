@@ -21,40 +21,44 @@ in datascript. Datascript uses the datalog query language and a subset of clojur
 
 Tests for this repository are non-existant bacause the content is non-operable outside a logseq environment
 
-# Repository Contents
+# Repository Notes
 
 ## logseq kits
 
-insertToPurchases.md
-templateSlashCommand.md
-referenceCountKit.md
-embedQuery.md
-md-button.md
-newActivityWizard.md # not done
-futureEventsTable.md
-nextRefIcon.md
-shoppingItemCount.md
-openOrders.md
-groceryItemCount.md
-doingWidget.md
-insertListItem.md
-openorderCount.md
-collapseBlock.md
-kitButton.md
-journalOrganizationBlocks.md
-journalGroceryWidget.md
-nextAppointment.md
-exportquery.md
-youtubeIconLinker.md
-scheduleDateToday.md
+The first javascript block contains the kit code. 
+
+- insertToPurchases.md
+- templateSlashCommand.md
+- referenceCountKit.md
+- embedQuery.md
+- md-button.md
+- newActivityWizard.md *(in progress)*
+- futureEventsTable.md
+- nextRefIcon.md
+- shoppingItemCount.md
+- openOrders.md
+- groceryItemCount.md
+- doingWidget.md
+- insertListItem.md
+- openorderCount.md
+- collapseBlock.md
+- kitButton.md
+- journalOrganizationBlocks.md
+- journalGroceryWidget.md
+- nextAppointment.md
+- exportquery.md
+- youtubeIconLinker.md
+- scheduleDateToday.md
 
 ### DEPRECIATED
+
 futureAppointmentTable.md
 refIcon.md
 purchaseHolderComponent.md
 daysUntilNextAppointment.md
 
 ## Advanced Queries
+
 advanced query.md # main query library
 grocery list.md
 shopping.md
@@ -66,10 +70,12 @@ people.md
 projects-example.md
 
 ## Pages
+
 templates.md 
 data.md
 
 # projects
+
 %3Alogseq-journal-buddy-improvement-2024.6.md
 %3Alogseq-events-and-appointments.md
 
